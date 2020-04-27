@@ -7,22 +7,22 @@ Types of PIDs made available through geoconnex.us are:
   - Examples include: stream gages, wells, dam information, etc.
   - Redirect from `geoconnex.us/{org-namespace}/{org-path}` to `{org-url}`
   - Organizations own and maintain the PID list in this repo.
-  - [More info and examples here.](org-resources)
+  - [More info and examples here.](Organization-Specific-Resources)
 - Community reference locations.
   - Provides referenceable identifiers for shared surface water and groundwater locations.
   - Examples: NHD events, catchment indexes, groundwater wells.
   - Redirect from `geoconnex.us/{theme-namespace}/{id}` to `{community-system-url}`
   - A community actor or group would be required to curate these locations through some process managed outside this repository.
-  - [More info and examples here.](com-resources)
+  - [More info and examples here.](Community-Reference-Locations)
 - Environmental feature of interest.
   - Provides referenceable identifiers for shared environmental features.
   - Examples: Reachcodes, comids, local aquifer ids.
   - Redirect from `geoconnex.us/{authority-namespace}/{authority-path}` to {community-canonical-url}
   - An authoritative community-oriented group would be expected to maintain these identifiers for the community.
-  - [More info and examples here.](foi-resources)
+  - [More info and examples here.](Environmental-Feature-of-Interest-Resources)
 - Established cataloging feature.
   - Provides referenceable identifiers for areal / place cataloging features.
   - Examples: hydrologic units, principle aquifers, counties, states. 
   - Redirect from `geoconnex.us/{authority-namespace}/{authority-path}` to `{community-canonical-url}`
   - An authoritative community oriented group would be expected to maintain these for the community.
-  - [More info and examples here.](cat-resources)
+  - [More info and examples here.](Catalog-Feature-Resources)
