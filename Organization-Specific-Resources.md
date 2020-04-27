@@ -1,0 +1,5 @@
+- Organizational monitoring or other information resources.
+  - Provides stable identifiers for any organizations' resources.
+  - Examples include: stream gages, wells, dam information, etc.
+  - Redirect from `geoconnex.us/{org-namespace}/{org-path}` to `{org-url}`
+  - Organizations own and maintain the PID list in this repo.
