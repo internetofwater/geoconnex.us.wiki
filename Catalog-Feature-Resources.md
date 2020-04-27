@@ -1,0 +1,5 @@
+- Established cataloging feature.
+  - Provides referenceable identifiers for areal / place cataloging features.
+  - Examples: hydrologic units, principle aquifers, counties, states. 
+  - Redirect from `geoconnex.us/{authority-namespace}/{authority-path}` to `{community-canonical-url}`
+  - An authoritative community oriented group would be expected to maintain these for the community.
