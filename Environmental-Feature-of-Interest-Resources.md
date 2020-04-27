@@ -1,0 +1,5 @@
+- Environmental feature of interest.
+  - Provides referenceable identifiers for shared environmental features.
+  - Examples: Reachcodes, comids, local aquifer ids.
+  - Redirect from `geoconnex.us/{authority-namespace}/{authority-path}` to {community-canonical-url}
+  - An authoritative community-oriented group would be expected to maintain these identifiers for the community.
