@@ -1,0 +1,5 @@
+- Community reference locations.
+  - Provides referenceable identifiers for shared surface water and groundwater locations.
+  - Examples: NHD events, catchment indexes, groundwater wells.
+  - Redirect from `geoconnex.us/{theme-namespace}/{id}` to `{community-system-url}`
+  - A community actor or group would be required to curate these locations through some process managed outside this repository.
