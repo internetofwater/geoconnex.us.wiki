@@ -1,6 +1,12 @@
-Welcome to the geoconnex.us wiki!
+### Get involved in `geoconnex.us`
+The `geoconnex.us` PID server is just getting started and we need as many people involved as possible to get things off the ground. Here are ways to get involved:
 
-Types of PIDs made available through geoconnex.us are:
+1. Mint PIDs for your organizations web resources. [The README of this repository has details.](https://github.com/internetofwater/geoconnex.us)
+1. Add some structured data to your landing pages. See [ELFIE](https://opengeospatial.github.io/ELFIE/) and [science-on-schema.org](https://github.com/ESIPFed/science-on-schema.org) for details.
+1. Engage in the discussion in the issues. We want to hear from you! [Open an issue with your ideas and questions.](https://github.com/internetofwater/geoconnex.us/issues)
+1. Join a geoconnex.us sprint. We're hoping to hold one or more `geoconnex.us` cross-organization development sprints. [See here for more.](geoconnex-Sprint)
+
+### Types of PIDs made available through geoconnex.us are: (DRAFT -- to be vetted through implementation examples)
 
 - Organizational monitoring or other information resources.
   - Provides stable identifiers for any organizations' resources.
