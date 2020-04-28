@@ -4,7 +4,7 @@ The `geoconnex.us` PID server is just getting started and we need as many people
 1. Mint PIDs for your organizations web resources. [The README of this repository has details.](https://github.com/internetofwater/geoconnex.us)
 1. Add some structured data to your landing pages. See [ELFIE](https://opengeospatial.github.io/ELFIE/) and [science-on-schema.org](https://github.com/ESIPFed/science-on-schema.org) for details.
 1. Engage in the discussion in the issues. We want to hear from you! [Open an issue with your ideas and questions.](https://github.com/internetofwater/geoconnex.us/issues)
-1. Join a geoconnex.us activity. We're hoping to hold one or more `geoconnex.us` cross-organization development activites. [See here for more.](geoconnex-barn-raising)
+1. Join a geoconnex.us activity. We're hoping to hold one or more `geoconnex.us` cross-organization development activites. [See here for more.](geoconnex.us-barn-raising)
 
 ### Types of PIDs made available through geoconnex.us are: (DRAFT -- to be vetted through implementation examples)
 
