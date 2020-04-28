@@ -9,6 +9,7 @@ Participants: USGS-Water, IoW, ... ?
 1. Kick off telecon -- two hours. (June 1st?)
 1. Mid-raising telecon -- one hour on Monday of third week. (June 15th)
 1. Barn-raising tour -- one hour on Friday of fourth week. (June 26th)  
+
 **Outcomes:** Will put in place some fundamental PIDs and set the stage for establishing structured data and community landing content. Example outcomes include:
 1. Mint PIDs and establish a plan for landing content.
 1. Add rudimentary structured data to existing organizational resources.
