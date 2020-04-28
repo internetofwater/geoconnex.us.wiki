@@ -5,16 +5,16 @@ Goal: Vet the initial geoconnex.us setup and clarify questions for future implem
 Participants: USGS-Water, IoW, ... ?
 
 Organizational Resources:
-- Selected USGS Stream Gages and USGS/NGWMN Wells
+- Selected USGS Monitoring Locations 
+- NGWMN Wells
 
 Community Reference Locations:
 - NHDPlusV2 GageLoc
-- Initial registry of wells
 
 Environmental Features of Interest:
-- COMID Catchments
-- Local aquifers
+- COMID Catchments as proxy for flowlines.
+- Local aquifers?
 
 Cataloging Features:
-- Hydrologic Units
-- Principle aquifers
+- Hydrologic Units (NHDPlusV2 to HU12)
+- [National Aquifers](https://water.usgs.gov/ogw/NatlAqCode-reflist.html)
