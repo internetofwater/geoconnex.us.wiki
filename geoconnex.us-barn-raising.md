@@ -17,7 +17,7 @@ Participants: USGS-Water, IoW, ... ?
 
 **The following are example resources that could be included in the barn raising.**
 Organizational Resources: (These should be web pages that already exist)
-- Selected USGS Monitoring Locations 
+- Selected USGS Monitoring Locations (Stream, Lake, and Well sites) 
 - NGWMN Wells
 
 Community Reference Locations: (These will have placeholder web resources for PIDs to link to)
