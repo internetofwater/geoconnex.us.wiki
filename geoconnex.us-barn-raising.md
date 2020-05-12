@@ -32,5 +32,5 @@ Environmental Features of Interest: (These will have placeholder web resources f
 - NHD Waterbodies
 
 Cataloging Features: (These will have placeholder web resources for PIDs to link to)
-- Hydrologic Units (NHDPlusV2 to HU12)
-- [National Aquifers](https://water.usgs.gov/ogw/NatlAqCode-reflist.html)
+- Hydrologic Units (NHDPlusV2 to HU12) [HU02 done](https://info.geoconnex.us/collections/hu02/items)
+- [National Aquifers](https://water.usgs.gov/ogw/NatlAqCode-reflist.html) [done](https://info.geoconnex.us/collections/nat_aq/items)
