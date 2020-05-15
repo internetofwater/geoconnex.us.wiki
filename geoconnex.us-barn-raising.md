@@ -19,6 +19,7 @@ Participants: USGS-Water, IoW, ... ?
 Organizational Resources: (These should be web pages that already exist)
 - Selected USGS Monitoring Locations (Stream, Lake, and Well sites) 
 - NGWMN Wells
+- WaDE Sites
 
 Community Reference Locations: (These will have placeholder web resources for PIDs to link to)
 - Gage Locations
