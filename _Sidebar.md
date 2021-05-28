@@ -1,2 +1,2 @@
-# Templates
+# JSON-LD Document Templates
 ###  Dams
