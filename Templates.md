@@ -19,7 +19,7 @@ geoconnex.us relies on data providers publishing json-ld formatted metadata in h
 * Facilities
   * thermoelectric
   * hydroelectric (inherits from dams)
-  * dams
+  * [dams](https://github.com/internetofwater/geoconnex.us/wiki/Dams)
   * bridges
   * points of diversion
   * points of use
