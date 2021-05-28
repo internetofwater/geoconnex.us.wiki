@@ -13,15 +13,15 @@ geoconnex.us relies on data providers publishing json-ld formatted metadata in h
     * hydrologic areas
     * administrative/political areas
     * other areas
-  * Groundwater
-    * wells
-    * soil moisture sensors
-  * Facilities
-    * thermoelectric
-    * hydroelectric
-    * dams
-    * bridges
-    * points of diversion
-    * points of use
-    * points of discharge
-    * artificial storage
+* Groundwater
+  * wells
+  * soil moisture sensors
+* Facilities
+  * thermoelectric
+  * hydroelectric (inherits from dams)
+  * dams
+  * bridges
+  * points of diversion
+  * points of use
+  * points of discharge
+  * artificial storage
