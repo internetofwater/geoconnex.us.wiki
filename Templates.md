@@ -11,16 +11,17 @@ geoconnex.us relies on data providers publishing json-ld formatted metadata in h
     * discrete sample location
   * Aggregate reporting areas
     * hydrologic areas
-    *             administrative/political areas
-    *             other areas
-  *     Groundwater
-    *         wells
-    *         soil moisture sensors
-  *     Facilities
-    *         thermoelectric
-    *         hydroelectric
-  *         dams
- *         bridges
-*         points of diversion
-*         points of use
-*         artificial storage
+    * administrative/political areas
+    * other areas
+  * Groundwater
+    * wells
+    * soil moisture sensors
+  * Facilities
+    * thermoelectric
+    * hydroelectric
+    * dams
+    * bridges
+    * points of diversion
+    * points of use
+    * points of discharge
+    * artificial storage
