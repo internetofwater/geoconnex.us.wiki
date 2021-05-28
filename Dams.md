@@ -10,11 +10,11 @@ This example is defined around this resource https://data.usbr.gov/catalog/4367
   "https://opengeospatial.github.io/ELFIE/json-ld/hyf.jsonld",
   "https://opengeospatial.github.io/ELFIE/json-ld/sosa.jsonld"
  ],
- "@id": "https://geoconnex.us/usbr/rise/locations/01049265",
+ "@id": "https://geoconnex.us/usbr/rise/locations/3511", ## based on RISE location identifier, as is https://data.usbr.gov/time-series/selection?lo=3511
  "@type": [
   "http://www.opengeospatial.org/standards/waterml2/hy_features/HY_HydroLocation",
   "http://www.opengeospatial.org/standards/waterml2/hy_features/HY_HydrometricFeature",
-  "sosa:Sample"
+  "sosa:ObservationCollection"
  ],
  "name": "Nambe Falls Reservoir and Dam",
  "about": "https://geoconnex.us/ref/dams/NM00412", #based on USACE NID NM00412
@@ -25,32 +25,26 @@ This example is defined around this resource https://data.usbr.gov/catalog/4367
    "@type": "http://www.opengeospatial.org/standards/waterml2/hy_features/HY_HydroNexus"
   }
  ],
- "isSampleOf": [ # dont htink we need this
-  {
-   "@id": "https://opengeospatial.github.io/ELFIE/usgs/nhdplusflowline/uswb/010300032404",
-   "@type": "http://www.opengeospatial.org/standards/waterml2/hy_features/HY_HydrographicNetwork"
-  }
- ],
- "isFeatureOfInterestOf": [
+ "isFeatureOfInterestOf": [ #or sosa:hasMember
   {
    "@id": "https://data.usbr.gov/catalog/4367/item/6112",
-   "@type": "ssn-ext:ObservationCollection"
+   "@type": "sosa:ObservationCollection"
   },
   {
    "@id": "https://data.usbr.gov/catalog/4367/item/6113",
-   "@type": "ssn-ext:ObservationCollection"
+   "@type": "sosa:ObservationCollection"
   },
   {
    "@id": "https://data.usbr.gov/catalog/4367/item/6114",
-   "@type": "ssn-ext:ObservationCollection"
+   "@type": "sosa:ObservationCollection"
   },
   {
    "@id": "https://data.usbr.gov/catalog/4367/item/6115",
-   "@type": "ssn-ext:ObservationCollection"
+   "@type": "sosa:ObservationCollection"
   },
   {
    "@id": "https://data.usbr.gov/catalog/4367/item/6116",
-   "@type": "ssn-ext:ObservationCollection"
+   "@type": "sosa:ObservationCollection"
   }
  ],
  "geo": {
