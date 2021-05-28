@@ -1,3 +1,8 @@
+This is a work in progress to represent a Dam that includes links to time series data. The use case is based around representing resources about a dam in the USBR RISE system or USACE NID system, that presumably is schema:about a dam in /ref/dams as hosted by UFOKN.
+
+This example is defined around this resource https://data.usbr.gov/catalog/4367
+
+
 ```
 {
  "@context": [
@@ -11,17 +16,16 @@
   "http://www.opengeospatial.org/standards/waterml2/hy_features/HY_HydrometricFeature",
   "sosa:Sample"
  ],
- "name": "Kennebec River at North Sidney, Maine",
- "sameAs": "https://waterdata.usgs.gov/nwis/inventory/?site_no=01049265",
- "image": "https://waterdata.usgs.gov/nwisweb/graph?agency_cd=USGS&site_no=01049265&parm_cd=00060&period=100",
+ "name": "Nambe Falls Reservoir and Dam",
+ "about": "https://geoconnex.us/ref/dams/NM00412", #based on USACE NID NM00412
  "HY_HydroLocationType": "dam",
- "realizedNexus": [
+ "realizedNexus": [ #IDK about this
   {
    "@id": "https://opengeospatial.github.io/ELFIE/usgs/huc12pp/uswb/010300032404",
    "@type": "http://www.opengeospatial.org/standards/waterml2/hy_features/HY_HydroNexus"
   }
  ],
- "isSampleOf": [
+ "isSampleOf": [ # dont htink we need this
   {
    "@id": "https://opengeospatial.github.io/ELFIE/usgs/nhdplusflowline/uswb/010300032404",
    "@type": "http://www.opengeospatial.org/standards/waterml2/hy_features/HY_HydrographicNetwork"
@@ -29,26 +33,36 @@
  ],
  "isFeatureOfInterestOf": [
   {
-   "@id": "https://opengeospatial.github.io/ELFIE/usgs/q/uswb/010300032404",
-   "@type": "sosa:Observation"
+   "@id": "https://data.usbr.gov/catalog/4367/item/6112",
+   "@type": "ssn-ext:ObservationCollection"
   },
   {
-   "@id": "https://opengeospatial.github.io/ELFIE/usgs/et/uswb/010300032404",
-   "@type": "sosa:Observation"
+   "@id": "https://data.usbr.gov/catalog/4367/item/6113",
+   "@type": "ssn-ext:ObservationCollection"
   },
   {
-   "@id": "https://opengeospatial.github.io/ELFIE/usgs/pr/uswb/010300032404",
-   "@type": "sosa:Observation"
+   "@id": "https://data.usbr.gov/catalog/4367/item/6114",
+   "@type": "ssn-ext:ObservationCollection"
+  },
+  {
+   "@id": "https://data.usbr.gov/catalog/4367/item/6115",
+   "@type": "ssn-ext:ObservationCollection"
+  },
+  {
+   "@id": "https://data.usbr.gov/catalog/4367/item/6116",
+   "@type": "ssn-ext:ObservationCollection"
   }
  ],
  "geo": {
   "@type": "schema:GeoCoordinates",
-  "schema:latitude": 44.4722,
-  "schema:longitude": -69.6839
+  "schema:latitude": 35.97499,
+  "schema:longitude": -105.91753
  },
  "gsp:hasGeometry": {
-  "@type": "gsp:Geometry",
-  "gsp:asWKT": "POINT (-69.68389 44.47222)"
- }
+   "@type": "sf:Point",
+   "gsp:asWKT": {
+        "@type": "gsp:wktLiteral",
+        "@value": "POINT (-105.91753 435.97499)"
+   }
 }
 ```
